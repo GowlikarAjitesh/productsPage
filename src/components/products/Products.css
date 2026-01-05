@@ -1,0 +1,47 @@
+/* Main container */
+.productsList-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 24px;
+  padding: 24px;
+  background-color: #f5f6fa;
+}
+
+/* Page title (optional) */
+.products-title {
+  grid-column: 1 / -1;
+  font-size: 28px;
+  font-weight: 600;
+  color: #2d3436;
+  margin-bottom: 12px;
+}
+
+/* Loader */
+.loader {
+  text-align: center;
+  font-size: 18px;
+  padding: 40px;
+  color: #636e72;
+}
+
+/* Error message */
+.error {
+  text-align: center;
+  color: #d63031;
+  font-size: 16px;
+  padding: 20px;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  .products-container {
+    padding: 16px;
+    gap: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .products-container {
+    grid-template-columns: 1fr;
+  }
+}
